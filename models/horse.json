@@ -1,1 +1,1 @@
-{"solids": [], "fires": []}
+{"idle": {"duration": 3.4, "speed": 0.0, "low": -0.002}, "walk": {"duration": 1.167, "speed": 1.02, "low": -0.051}, "trot": {"duration": 0.667, "speed": 2.2, "low": -0.003}, "gallop": {"duration": 0.583, "speed": 5.03, "low": -0.093}, "rear": {"duration": 0.95, "speed": 0.0, "low": 0.099}}
