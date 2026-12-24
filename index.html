@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>마지막 고을</title><style>#edge{pointer-events:none;background:radial-gradient(at 50% 46%,#0000 52%,#080a106b 100%);position:fixed;inset:0}</style>  <script type="module" crossorigin src="./assets/index-CTfQqeg2.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/GLTFLoader-97oUsTry.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-CicjYJiL.css">
+</head>
+<body><canvas id="c"></canvas><div id="edge"></div><div id="flash"></div><div id="dark"></div><div id="slowveil"></div>
+<div id="hud" hidden>
+  <div id="me"><div class="bar hp"><i></i><b></b></div><div class="bar sp"><i></i></div><div id="arrows"></div></div>
+  <div id="wave"></div><div id="boss" hidden><span></span><div class="bar"><i></i><b></b></div></div><canvas id="mini" role="img" aria-label="둘레 지도" hidden></canvas><div id="combo"><b>0</b><span>연타</span></div><div id="msg"></div><div id="place" role="status"></div><div id="sky"></div><div id="lesson" role="status" hidden></div>
+  <div id="keys"><span><kbd>왼쪽 클릭</kbd> 이동과 베기</span><span><kbd>Shift</kbd> 제자리 베기</span><span><kbd>오른쪽 누르기</kbd> 활</span><span><kbd>F</kbd> 쳐내기</span><span><kbd>Space</kbd> 구르기</span><span id="skillkey" hidden><kbd>1</kbd> <span></span></span><span id="callkey"><kbd>Q</kbd> 화살비</span><span id="tabkey" hidden><kbd>Tab</kbd> 지도</span><span><kbd>Esc</kbd> 멈춤</span></div>
+</div>
+<div id="map" hidden><header><h2>팔도 지도</h2><span id="count"></span><span id="alert" role="status"></span></header><div id="mapbox"></div>
+<aside><section><h3 id="cname"></h3><p id="cregion"></p><p class="boss">적장 <b id="cboss"></b></p><p id="cnote"></p><p id="creward"></p><p id="cbest"></p><button id="go" class="main">출진</button></section>
+<button id="tobase" class="side">거점으로</button><button id="wipe" class="plain">처음부터 다시 하기</button></aside></div>
+<div id="base" hidden><header><h2>거점</h2><p id="bnote"></p></header><footer><p id="pts"></p><div id="skills"></div><button id="tomap" class="main">지도로</button></footer></div>
+<div id="result" hidden><div><h2 id="rt"></h2><p id="rs"></p><p id="rp"></p><button id="rgo" class="main"></button><button id="rmap" class="plain">지도로</button></div></div>
+<div id="menu"><h1>마지막 고을</h1><p>조선에 단 한 고을만 남았다</p><button id="start" disabled>불러오는 중</button><button id="opt" class="plain">설정</button><small style="position:absolute;bottom:14px;opacity:.55;font-size:11px">지형 AWS Terrain Tiles · 강 © OpenStreetMap contributors · 식물과 바위 Poly Haven</small></div>
+<div id="pause" role="dialog" aria-modal="true" aria-labelledby="pt" hidden><div><h2 id="pt">멈춤</h2>
+<fieldset><legend>난이도</legend><div id="level" class="pick"></div><p id="lnote"></p></fieldset>
+<fieldset><legend>화질</legend><div id="quality" class="pick"></div></fieldset>
+<label class="row">소리 크기 <input type="range" id="vol" min="0" max="10" step="1"></label>
+<label class="row"><input type="checkbox" id="calm"> 화면 흔들림과 번쩍임 줄이기</label>
+<p id="keylist"><kbd>왼쪽 클릭</kbd> 땅이면 이동, 적이면 베기 <kbd>Shift</kbd> + <kbd>왼쪽</kbd> 제자리 베기 <kbd>오른쪽 누르기</kbd> 활 <kbd>F</kbd> 쳐내기 <kbd>Space</kbd> 구르기 <kbd>Q</kbd> 화살비 <kbd>1</kbd> 동지 기술 <kbd>Tab</kbd> 지도 크게 <kbd>Esc</kbd> 멈춤</p>
+<dl id="moves"><dt>베기 1번 + 오른쪽</dt><dd>밀어차기: 날아간 적이 다른 적과 부딪힙니다</dd><dt>베기 2번 + 오른쪽</dt><dd>물러나 쏘기: 화살 세 발</dd><dt>베기 3번 + 오른쪽</dt><dd>꿰뚫기: 막는 적도 뚫습니다</dd><dt>베기 4번</dt><dd>회오리 베기</dd><dt>쳐내기나 아슬아슬한 구르기 뒤 베기</dt><dd>되받아 베기</dd></dl>
+<button id="pgo" class="main">계속하기</button><div id="pmore"><button id="pagain" class="plain">이 싸움 다시 하기</button><button id="pmap" class="plain">지도로 나가기</button></div></div></div></body></html>
