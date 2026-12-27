@@ -1,1 +1,0 @@
-export{t as GLTFLoader}from"./GLTFLoader-Bw3erJ9X.js";
