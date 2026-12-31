@@ -1,0 +1,1 @@
+export{t as GLTFLoader}from"./GLTFLoader-C1vWQIgE.js";
