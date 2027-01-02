@@ -1,1 +1,1 @@
-{"moves": ["blink", "hurt", "shout", "smile"], "at": {"blink": [0, 3061], "hurt": [12244, 12174], "shout": [60940, 12137], "smile": [109488, 11984]}}
+{"moves": ["blink", "hurt", "shout", "smile", "grin"], "at": {"blink": [0, 3061], "hurt": [12244, 12174], "shout": [60940, 12137], "smile": [109488, 11984], "grin": [157424, 12137]}}

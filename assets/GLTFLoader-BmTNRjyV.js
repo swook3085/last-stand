@@ -1,0 +1,1 @@
+export{t as GLTFLoader}from"./GLTFLoader-C_-eKc_3.js";
